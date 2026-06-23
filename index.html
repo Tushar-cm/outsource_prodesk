@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Literary Nexus - An Evening of Literary Excellence</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="page-header" role="banner">
+        <nav class="navbar" aria-label="Main navigation">
+            <div class="navbar-container">
+                <div class="navbar-brand">
+                    <span class="brand-text">The Literary Nexus</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#hero" aria-label="Jump to event hero section">Home</a></li>
+                    <li><a href="#authors" aria-label="Jump to featured authors section">Authors</a></li>
+                    <li><a href="#schedule" aria-label="Jump to event schedule section">Schedule</a></li>
+                    <li><a href="#registration" aria-label="Jump to registration form">RSVP</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Phase 2: Hero Section -->
+        <section class="hero" id="hero" role="region" aria-label="Event hero section with countdown">
+            <div class="hero-background" style="background-image: url('https://picsum.photos/id/1015/1600/900');">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-headline">The Literary Nexus Presents: An Evening with Distinguished Authors</h1>
+                <h2 class="hero-subheadline">A Signature Series Engagement</h2>
+                
+                <div class="countdown-container" role="region" aria-label="Event countdown timer" aria-live="polite">
+                    <div class="countdown-label">Event Commences In:</div>
+                    <div class="countdown-timer">
+                        <div class="countdown-item">
+                            <span class="countdown-value" id="countdown-days">0</span>
+                            <span class="countdown-label">Days</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-value" id="countdown-hours">0</span>
+                            <span class="countdown-label">Hours</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-value" id="countdown-minutes">0</span>
+                            <span class="countdown-label">Minutes</span>
+                        </div>
+                        <div class="countdown-item">
+                            <span class="countdown-value" id="countdown-seconds">0</span>
+                            <span class="countdown-label">Seconds</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="cta-button" id="cta-scroll-button" aria-label="Scroll to registration and logistics section">
+                    Secure Your Exclusive Engagement Slot
+                </button>
+            </div>
+        </section>
+
+        <!-- Phase 3: Featured Literary Personalities -->
+        <section class="authors-section" id="authors" role="region" aria-label="Featured literary personalities">
+            <div class="section-container">
+                <h2 class="section-heading">Featured Literary Personalities</h2>
+                <p class="section-description">Meet the distinguished authors and thought leaders shaping contemporary literature</p>
+                
+                <div class="authors-grid" id="authors-grid" role="list">
+                    <!-- Author cards will be dynamically inserted here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 4: Event Schedule & Registration -->
+        <section class="schedule-section" id="schedule" role="region" aria-label="Event schedule">
+            <div class="section-container">
+                <h2 class="section-heading">Engagement Schedule & Key Logistics</h2>
+                
+                <div class="schedule-content">
+                    <div class="schedule-list">
+                        <h3 class="schedule-subtitle">Event Timeline</h3>
+                        <ul class="timeline" role="list">
+                            <li class="timeline-item" role="listitem">
+                                <span class="timeline-time">7:00 PM</span>
+                                <span class="timeline-description">Doors Open & Welcome Reception</span>
+                            </li>
+                            <li class="timeline-item" role="listitem">
+                                <span class="timeline-time">7:30 PM</span>
+                                <span class="timeline-description">Author Reading & Discussion</span>
+                            </li>
+                            <li class="timeline-item" role="listitem">
+                                <span class="timeline-time">8:30 PM</span>
+                                <span class="timeline-description">Q&A Session with Authors</span>
+                            </li>
+                            <li class="timeline-item" role="listitem">
+                                <span class="timeline-time">9:00 PM</span>
+                                <span class="timeline-description">Book Signing & Networking</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="venue-info">
+                        <h3 class="schedule-subtitle">Venue Information</h3>
+                        <h4 class="venue-name">Portland Grand Ballroom</h4>
+                        <p class="venue-address">
+                            1234 Literary Lane<br>
+                            Portland, OR 97214<br>
+                            United States
+                        </p>
+                        
+                        <div class="venue-map">
+                            <a href="https://maps.google.com/?q=Portland+Grand+Ballroom+Portland+OR" target="_blank" rel="noopener noreferrer" aria-label="View venue location on Google Maps">
+                                <img src="https://via.placeholder.com/600x400?text=View+Map" alt="Venue Location Map" loading="lazy">
+                            </a>
+                        </div>
+
+                        <h4 class="parking-subtitle">Parking Information</h4>
+                        <p class="parking-info">
+                            Valet parking available. Self-park options within 2 blocks. Public transit accessible via TriMet Line 15.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 4: RSVP Registration -->
+        <section class="registration-section" id="registration" role="region" aria-label="RSVP registration form">
+            <div class="section-container">
+                <h2 class="section-heading">Registration & Logistics</h2>
+                <p class="section-description">Confirm your attendance to ensure your spot at this exclusive literary event</p>
+                
+                <form class="rsvp-form" method="POST" action="https://httpbin.org/post" id="rsvp-form" aria-label="RSVP form">
+                    <div class="form-group">
+                        <label for="rsvp-name" class="form-label">Full Name <span class="required" aria-label="required">*</span></label>
+                        <input 
+                            type="text" 
+                            id="rsvp-name" 
+                            name="name" 
+                            class="form-input"
+                            placeholder="Your Full Name"
+                            required
+                            aria-required="true"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rsvp-email" class="form-label">Professional Email <span class="required" aria-label="required">*</span></label>
+                        <input 
+                            type="email" 
+                            id="rsvp-email" 
+                            name="email" 
+                            class="form-input"
+                            placeholder="Your Professional Email"
+                            required
+                            aria-required="true"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="rsvp-affiliation" class="form-label">Organization/Affiliation</label>
+                        <input 
+                            type="text" 
+                            id="rsvp-affiliation" 
+                            name="affiliation" 
+                            class="form-input"
+                            placeholder="Your Organization/Affiliation (Optional)"
+                        >
+                    </div>
+
+                    <button type="submit" class="submit-button" aria-label="Submit RSVP form">
+                        Confirm Your Attendance
+                    </button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="page-footer" role="contentinfo">
+        <div class="footer-container">
+            <p>&copy; 2024 The Literary Nexus. All rights reserved.</p>
+            <p>For inquiries, contact us at <a href="mailto:events@literarynexus.com">events@literarynexus.com</a></p>
+        </div>
+    </footer>
+
+    <!-- Modal for author bio expansion -->
+    <div class="author-modal" id="author-modal" role="dialog" aria-hidden="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal" id="modal-close">×</button>
+            <h3 id="modal-title" class="modal-title"></h3>
+            <div class="modal-bio"></div>
+        </div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+</body>
+</html>
